@@ -16,6 +16,43 @@ This project builds a machine learning classification model to detect fraudulent
 - **Data Manipulation:** `pandas`, `numpy`
 - **Machine Learning:** `scikit-learn` (`LogisticRegression`, `train_test_split`, `classification_report`)
 
+
+## 📊 Dataset
+The dataset used for this project is the standard Credit Card Fraud Detection dataset. Due to file size constraints, the .csv file is not included in this repository.
+
+You can download the dataset from Kaggle.
+
+Place the creditcard.csv file in the same directory as the notebook to run the code.
+
+⚙️ Installation & Setup
+Clone the repository:
+
+Bash
+git clone [https://github.com/your-username/Credit-Card-Fraud-Detection.git](https://github.com/your-username/Credit-Card-Fraud-Detection.git)
+cd Credit-Card-Fraud-Detection
+Install the required dependencies:
+
+Bash
+pip install -r requirements.txt
+Launch Jupyter Notebook:
+
+Bash
+jupyter notebook
+
+* **Important:** In the README template above, find the URL under "Installation & Setup" and change `your-username` to your actual GitHub username.
+* Click the green **Commit changes...** button at the top right.
+
+---
+
+### Phase 5: Ignore the Local CSV File
+If you ever clone this repository back to your local computer and start using Git through the command line, you want to make sure Git ignores the large CSV file.
+* On your GitHub repo page, click on the `.gitignore` file.
+* Click the pencil icon to edit it.
+* Scroll to the very bottom of the file, add a new line, and type:
+  ```text
+  # Ignore large dataset
+  creditcard.csv
+
 ## 📂 Repository Structure
 ```text
 ├── notebooks/
